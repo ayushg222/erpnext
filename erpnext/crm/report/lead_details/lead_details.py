@@ -41,6 +41,7 @@ def get_columns():
 		{"label": _("Email"), "fieldname": "email_id", "fieldtype": "Data", "width": 120},
 		{"label": _("Mobile"), "fieldname": "mobile_no", "fieldtype": "Data", "width": 120},
 		{"label": _("Phone"), "fieldname": "phone", "fieldtype": "Data", "width": 120},
+		{"label": _("Designation"), "fieldname": "designation", "fieldtype": "Data", "width": 120},
 		{
 			"label": _("Owner"),
 			"fieldname": "owner",
@@ -91,6 +92,7 @@ def get_data(filters):
 			lead.email_id,
 			lead.mobile_no,
 			lead.phone,
+			lead.designation,
 			lead.owner,
 			lead.company,
 			(Concat_ws(", ", address.address_line1, address.address_line2)).as_("address"),
